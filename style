@@ -1,0 +1,22 @@
+button {
+  font-size: 20px;
+  padding: 12px 25px;
+  border-radius: 8px;
+  border: none;
+  background-color: #4CAF50;
+  color: white;
+  cursor: pointer;
+}
+
+#increment {
+    background-color: purple;
+}
+#setzero{
+  background-color: cornflowerblue;
+}
+body {
+  background-image: url("Screenshot(89).png");
+  background-size: cover;
+  background-position: center;
+  margin : 0;
+}
